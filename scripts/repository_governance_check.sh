@@ -15,7 +15,7 @@ required_checks=(
 if [[ -n "${CALPQ_BRANCH_METADATA_FILE:-}" ]]; then
   branch_metadata="$(cat "$CALPQ_BRANCH_METADATA_FILE")"
 else
-  repository="${GITHUB_REPOSITORY:-robertdominik618/calpq-os}"
+  repository="${GITHUB_REPOSITORY:-robertdominik618/art-docs}"
   api="${GITHUB_API_URL:-https://api.github.com}"
   headers=(-H 'Accept: application/vnd.github+json')
   if [[ -n "${GITHUB_TOKEN:-}" ]]; then
