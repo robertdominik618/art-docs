@@ -1,3 +1,15 @@
+# ART Docs
+
+**Doklady a licence** — Doklady, licence, oprávnění, kompetence, smlouvy, karty a doložená platnost.
+
+Produktová rodina ART. Dřívější pracovní název: calpq-os. Repo bylo přejmenováno bez ztráty původní historie, větví nebo technických identifikátorů.
+
+[Produktová identita](docs/art/ART-PRODUCT-IDENTITY.md) · [Integrační mapa](docs/art/ART-INTEGRATION-MAP.md)
+
+---
+
+## Dosavadní dokumentace (zachovaná)
+
 # CALPQ OS — Kompetence / Licence
 
 CALPQ OS je projektový základ pro systém práce s kompetencemi, kvalifikacemi, oprávněními, doklady, lifecycle povinnostmi a ověřitelnými důkazy.
