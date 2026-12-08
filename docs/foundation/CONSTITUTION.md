@@ -12,7 +12,7 @@ This document defines the non-negotiable engineering and governance rules for CA
 
 1. Architecture before implementation.
 2. Quality before speed.
-3. Simplicity before complexity.
+3. Simplicity before unnecessary complexity — ART-NECESSITY-01.
 4. Reusable modules.
 5. Documented decisions.
 6. Testable features.
@@ -69,3 +69,13 @@ A material change to Core contracts, technology, security/privacy boundaries, au
 ## Definition of done
 
 A Foundation artifact is complete only when it is versioned, uniquely identified, reviewable, linked to applicable quality gates and verifiable by automation or an explicit review procedure.
+
+## ART-NECESSITY-01 — Minimum necessary complexity, maximum capability
+
+*Pluralitas non est ponenda sine necessitate.*
+
+Prefer the least complex solution that demonstrably meets the approved functional scope, including relevant advanced and exceptional scenarios. Before introducing a component, dependency, data authority, integration, agent or process, evaluate reuse, configuration, extension, composition and simpler alternatives. Reject unjustified duplication and spend. Keep routine UX simple while advanced capabilities remain accessible by role and context. Never reduce legal compliance, security/privacy, accessibility, testability, auditability, recoverability or necessary redundancy. Do not equate fewer lines, files or engines with quality. Material changes require recorded necessity, tradeoffs, evidence and existing approvals. No unrelated refactoring, production authorization or new standing service is implied.
+
+Preserve M00 feature freeze, the distinction between extraction and legal verification, authoritative provenance, security/privacy/accessibility and the existing CALPQ-PRIPOJ change process. No new technology or feature is authorized by this amendment alone.
+
+This repository's Constitution and existing change-control rules are the local authority. Owner-directed adoption, 2026-12-08; effective after controlled integration.
